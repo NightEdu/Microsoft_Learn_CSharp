@@ -42,3 +42,4 @@ string? nome3 = Console.ReadLine();
 Console.WriteLine("E a sua idade?");
 string? idade = Console.ReadLine();
 Console.WriteLine($"seu nome é {nome3} e sua idade é {idade}");
+
